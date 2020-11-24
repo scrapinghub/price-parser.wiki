@@ -12,7 +12,7 @@ You can use ``--dry-run --verbose`` flags first to preview changes.
 
 ## Making releases
 
-- Update HISTORY.rst in master (via PR or directly)
+- Update ``CHANGES.rst`` in master (via PR or directly)
 - use ``bumpversion`` (see above) to update the version
 - push changes with tags: ``git push --tags && git push``
 - a release would be pushed to PyPI from the build, as long as it's a tagged commit
